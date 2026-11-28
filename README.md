@@ -25,7 +25,7 @@ blade and Altair's sword in first person, and be an assassin in the Holy Land of
 
 ## The Animus weapon wheel
 
-Bring either hand to your chest and press its trigger. Move that controller’s thumbstick toward one of the eight pictured weapons, then release the trigger to draw your choice. The crimson sector marks your selection and the center shows a larger view. Click the right thumbstick to open VR settings separately.
+Bring either hand to your chest and press its trigger. Move that controller’s thumbstick toward one of the five pictured weapons, then release the trigger to draw your choice. The crimson sector marks your selection and the center shows a larger view. The five choices are Hidden Blade, Altaïr’s Short Blade, Altaïr’s Sword, Sword of Eden and Sword of Altaïr V2. Click the right thumbstick to open VR settings separately.
 
 ![Ivory and blue Animus wheel with the Sword of Eden selected](docs/img/animus-ivory-wheel.png)
 
@@ -43,14 +43,14 @@ Players have tested sword attacks and blocking with both the flat and the edge o
 
 ## Install and launch
 
-[Download AC VR V1.2 for Windows](https://github.com/Hngamers191/AC1-VR-MOD/releases/download/v1.2/AC-VR-V1.2.zip).
+[Download AC1 VR V1.3 for Windows](https://github.com/Hngamers191/AC1-VR-MOD/releases/download/v1.3/AC1-VR-V1.3.zip) · [Download the VR Hub](https://github.com/Hngamers191/AC1-VR-MOD/releases/download/v1.3/AC1-VR-Hub-V1.3.zip).
 
 For the original **Assassin's Creed (2007)** on Steam for Windows. The base VR mod has
 been tested on Meta Quest 3.
 
 1. Install the original **Assassin's Creed (2007)** from Steam on Windows. Use
    **Manage → Browse local files** in Steam to open the game folder.
-2. Extract the AC VR V1.2 ZIP. Copy the complete mod folder containing `RUN.bat`
+2. Extract the AC1 VR V1.3 ZIP. Copy the complete mod folder containing `RUN.bat`
    into the game folder, next to the game's `.exe`.
 3. Connect your headset and start its PC OpenXR runtime. Open the mod folder and run
    `RUN.bat` each time you play.
@@ -59,15 +59,19 @@ In the headset, click the right thumbstick to open the settings menu.
 
 ## Test notes
 
-Headfirst falls, sword throwing and procedural weather are in active testing.
+Headfirst falls and sword throwing are in active testing.
 
-## What changed in V1.2
+## AC1 VR V1.3
+
+Bug fixes and quality-of-life improvements.
+
+## Native gameplay
 
 - **Rendering and performance.** The DX10 build uses the native render scheduler and OpenXR stereo submission for gameplay. The headset tester reported smoother, stable play. The 87.3 FPS figure from the donor benchmark has not been verified for this release in the one-minute market test. Actual performance depends on the scene, headset settings and hardware.
 - **Combat.** Sword and dagger contact, physical blocking and controller feedback carry through to first-person fights. The game handles the final hit and fall, and defeated characters leave the blade-contact list. In the headset test, more than a dozen guards completed their hurt and fall animations across consecutive fights.
 - **Weapons and controls.** Draw the sword from your waist or Altaïr’s dagger from your back. The chest-trigger weapon wheel equips the selected weapon. Away from the chest, the right trigger flips the dagger around its hilt. The hidden blade follows the left wrist and gives feedback on extension and retraction. Armed movement and right-stick turning were adjusted for freer movement during fights.
 - **Hands and traversal.** The first-person gloves cover the wrist opening, with the white sleeves removed. The hand-mounted map, health display, grabbing and tracked-hand climbing are included.
-- **Settings and weather.** The VR settings include controls, comfort and mod options, credits and the in-headset changelog. Choose original game lighting or manually select day or night, with night lamps, weapon lighting and a separate rain toggle.
+- **VR settings.** Configure comfort, controls and weapon preferences from the headset. The Credits page includes an optional Ko-fi QR code.
 - **Campaign.** The public launcher opens the original campaign menu and uses your saves. The market test teleport is disabled. Memory Block 4 follows its normal Bureau checkpoint.
 
 ## Visual notes
@@ -94,13 +98,12 @@ In first person, you can see the lower edge of Altaïr’s cape when you look do
   That is normal for this build and it settles once the fight ends.
 
 Found something else? Message the authors — open an
-[issue](https://github.com/Hngamers191/AC1-VR-MOD/issues), or get in touch with HNgamers
-or MonsterDeadwood directly. Say what you were doing and what happened, and send the
+[issue](https://github.com/Hngamers191/AC1-VR-MOD/issues), or get in touch with H_ngamers directly. Say what you were doing and what happened, and send the
 newest folder from `cold_start\runs`; that folder is what makes a fault findable.
 
 ## Credits
 
-**The VR mod** — HNgamers, MonsterDeadwood
+**The VR mod** — H_ngamers
 
 **Sword models** — Vortix (Sword of Eden), Yuri (Sword of Altair v2),
 Milacetious (Altair's Short Blade)
@@ -108,12 +111,6 @@ Milacetious (Altair's Short Blade)
 **The game** — Assassin's Creed, Altair and the original designs are Ubisoft's.
 
 > Ask each model author for permission and credit them before sharing this mod publicly.
-
-## First-person sword test candidate
-
-Use the AC1VR DX10 collaborator test package dated 2026-11-17 as the base. With the game closed, back up the files listed in [the overlay](sword-candidate), then copy the contents of that folder into the mod folder beside its existing RUN.bat, preserving subdirectories. Run `RUN.bat --check` there before launching. For headset play, start the headset's OpenXR runtime and run `RUN.bat` without simulator arguments.
-
-The XR Sim replay recorded ordinary blade damage, an intercepted guard attack and a lethal counter against the same guard. Both processes exited cleanly and the encounter permissions and saves were restored. Physical-headset timing and feel remain unverified for this candidate. [Replay measurements](candidate-source/guard-replay.json)
 
 ## Thank you
 
