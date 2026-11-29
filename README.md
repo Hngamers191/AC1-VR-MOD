@@ -11,7 +11,7 @@
   <img src="https://img.shields.io/badge/status-in%20development-8C5A12?style=flat-square" alt="Status: in development">
 </p>
 
-<p align="center"><b>First-person VR · 6DoF head tracking · full motion controls for both hands · stereo OpenXR</b></p>
+<p align="center"><b>First-person VR · 6DoF head tracking · full motion controls for both hands · OpenXR rendering</b></p>
 
 <p align="center"><b><a href="https://hngamers191.github.io/AC1-VR-MOD/">Open the site →</a></b></p>
 
@@ -73,7 +73,7 @@ been tested on Meta Quest 3.
    **Manage → Browse local files** in Steam to open the game folder.
 2. Extract the AC1 VR V1.3 ZIP. Copy the complete mod folder containing `RUN.bat`
    into the game folder, next to the game's `.exe`.
-3. Connect your headset and start its PC OpenXR runtime. Open the mod folder and run
+3. Connect your headset and start its PC OpenXR runtime. If you use SteamVR, set it as the active OpenXR runtime. Open the mod folder and run
    `RUN.bat` each time you play.
 
 In the headset, click the right thumbstick to open the settings menu.
