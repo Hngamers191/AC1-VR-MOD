@@ -43,6 +43,8 @@ Players have tested sword attacks and blocking with both the flat and the edge o
 
 ## Quest motion controls
 
+![Left and right Quest Touch Plus buttons in V1.3](docs/img/quest-v13-controls.svg)
+
 | Control | First person | Third person |
 | --- | --- | --- |
 | Left stick | Move or steer. Click to switch to third person as Altaïr. | Move or steer. Click to return to first person as Altaïr. |
