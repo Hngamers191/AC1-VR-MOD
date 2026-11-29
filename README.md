@@ -78,14 +78,6 @@ been tested on Meta Quest 3.
 
 In the headset, click the right thumbstick to open the settings menu.
 
-## Test notes
-
-Headfirst falls and sword throwing are in active testing.
-
-## Visual notes
-
-The Animus loading room uses a shared image for both eyes. It can look flat in the headset, and the blue-cloud view can briefly appear during transitions. The requested continuous third-person stereo loading view remains unresolved. City gameplay uses stereo rendering. Nearby NPCs can occasionally flicker at the edge of the view. The lower cape is visible when looking down in first person.
-
 ## Changelog
 
 ### V1.3
