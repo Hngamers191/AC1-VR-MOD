@@ -69,6 +69,8 @@ The Animus loading room uses a shared image for both eyes. It can look flat in t
 
 ### V1.3
 
+HN Gamers updated the weapon wheel and VR settings for this release.
+
 - The Animus weapon wheel now shows five choices: Hidden Blade, Altaïr’s Short Blade, Altaïr’s Sword, Sword of Eden and Sword of Altaïr V2.
 - Choosing the short blade equips Altaïr’s brown-hilt back dagger. With the dagger drawn and your right hand away from your chest, press the right trigger to flip it around the hilt.
 - The Credits page in VR settings includes an optional Ko-fi QR code. The Windows VR Hub links to the V1.3 download.
@@ -89,8 +91,7 @@ In first person, you can see the lower edge of Altaïr’s cape when you look do
 ## Known issues
 
 - **Occasional NPC flicker in third person.** A character may briefly flicker as they pass through the edge of your view.
-- **Delays during combat.** Fights with several guards can slow down for a few seconds.
-  That is normal for this build and it settles once the fight ends.
+- **Double vision in the Animus loading screen.** While loading into a memory, Altaïr can appear twice in the headset even when the PC mirror shows a single figure.
 
 Found something else? Message the authors — open an
 [issue](https://github.com/Hngamers191/AC1-VR-MOD/issues), or get in touch with H_ngamers directly. Say what you were doing and what happened, and send the
@@ -98,7 +99,7 @@ newest folder from `cold_start\runs`; that folder is what makes a fault findable
 
 ## Credits
 
-**The VR mod** — H_ngamers
+**VR mod and V1.3 updates** — HN Gamers
 
 **Sword models** — Vortix (Sword of Eden), Yuri (Sword of Altair v2),
 Milacetious (Altair's Short Blade)
