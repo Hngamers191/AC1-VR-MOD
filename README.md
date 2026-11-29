@@ -69,8 +69,6 @@ The Animus loading room uses a shared image for both eyes. It can look flat in t
 
 ### V1.3
 
-HN Gamers updated the weapon wheel and VR settings for this release.
-
 - The Animus weapon wheel now shows five choices: Hidden Blade, Altaïr’s Short Blade, Altaïr’s Sword, Sword of Eden and Sword of Altaïr V2.
 - Choosing the short blade equips Altaïr’s brown-hilt back dagger. With the dagger drawn and your right hand away from your chest, press the right trigger to flip it around the hilt.
 - The Credits page in VR settings includes an optional Ko-fi QR code. The Windows VR Hub links to the V1.3 download.
@@ -99,7 +97,7 @@ newest folder from `cold_start\runs`; that folder is what makes a fault findable
 
 ## Credits
 
-**VR mod and V1.3 updates** — HN Gamers
+**The VR mod** — HN Gamers
 
 **Sword models** — Vortix (Sword of Eden), Yuri (Sword of Altair v2),
 Milacetious (Altair's Short Blade)
@@ -107,6 +105,8 @@ Milacetious (Altair's Short Blade)
 **The game** — Assassin's Creed, Altair and the original designs are Ubisoft's.
 
 > Ask each model author for permission and credit them before sharing this mod publicly.
+
+<sub>All work on the mod after V1.3 is by HN Gamers alone.</sub>
 
 ## Thank you
 
