@@ -41,6 +41,25 @@ Players have tested sword attacks and blocking with both the flat and the edge o
 - **Swappable swords** — Sword of Eden, Sword of Altair v2, Altair's Short Blade from your back, and more
 - **Play as Desmond, in the modern day** *(coming next)* — step out of the Animus and walk the present-day sections in VR
 
+## Quest motion controls
+
+| Control | First person | Third person |
+| --- | --- | --- |
+| Left stick | Move or steer. Click to switch to third person as Altaïr. | Move or steer. Click to return to first person as Altaïr. |
+| Right stick | Turn. Click to open or close VR settings. | Rotate the camera. Click to open or close VR settings. |
+| A | Legs action. Hold while moving in high profile to free-run. | Legs action, including free-running in high profile. Also confirms in startup menus. |
+| B | Hold to blend. Swing your tracked weapon to attack. | Weapon-hand action. Attack in combat. |
+| X | Empty-hand action when available. | Empty-hand action according to the game prompt. |
+| Y | Eagle Vision when available. | Eagle Vision when available. |
+| Right trigger | High profile during movement. With the short blade drawn, squeeze away from your chest to flip the dagger around its hilt. | Hold for high profile. Combine with movement and A for free-running. |
+| Left trigger | Aim your left hand and hold to pull an eligible loose object when enabled. | Use the contextual targeting action. |
+| Left or right grip | Hold a ledge and pull down to climb. Release to let go. Use a free hand to grab. | Use the original game’s contextual traversal controls. |
+| Left Menu button | Recenter your view. | Recenter your view. |
+
+In first person, bring either hand to your chest and press its trigger to open the weapon wheel. Select with that hand’s stick and release the trigger to equip. To draw by hand, squeeze the right grip at your waist for the sword or behind your right shoulder for the dagger. Swing to strike, meet an incoming blade to block, and flick your left wrist to extend or retract the hidden blade when the gesture is enabled.
+
+![Quest tracked-hand guide for climbing, grabbing, sword combat and the hidden blade](docs/img/tracked-hands.png)
+
 ## Install and launch
 
 [Download AC1 VR V1.3 for Windows](https://github.com/Hngamers191/AC1-VR-MOD/releases/download/v1.3/AC1-VR-V1.3.zip) · [Download the VR Hub](https://github.com/Hngamers191/AC1-VR-MOD/releases/download/v1.3/AC1-VR-Hub-V1.3.zip).
