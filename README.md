@@ -61,24 +61,19 @@ In the headset, click the right thumbstick to open the settings menu.
 
 Headfirst falls and sword throwing are in active testing.
 
-## AC1 VR V1.3
-
-Bug fixes and quality-of-life improvements.
-
-## Native gameplay
-
-- **Rendering and performance.** The DX10 build uses the native render scheduler and OpenXR stereo submission for gameplay. The headset tester reported smoother, stable play. The 87.3 FPS figure from the donor benchmark has not been verified for this release in the one-minute market test. Actual performance depends on the scene, headset settings and hardware.
-- **Combat.** Sword and dagger contact, physical blocking and controller feedback carry through to first-person fights. The game handles the final hit and fall, and defeated characters leave the blade-contact list. In the headset test, more than a dozen guards completed their hurt and fall animations across consecutive fights.
-- **Weapons and controls.** Draw the sword from your waist or Altaïr’s dagger from your back. The chest-trigger weapon wheel equips the selected weapon. Away from the chest, the right trigger flips the dagger around its hilt. The hidden blade follows the left wrist and gives feedback on extension and retraction. Armed movement and right-stick turning were adjusted for freer movement during fights.
-- **Hands and traversal.** The first-person gloves cover the wrist opening, with the white sleeves removed. The hand-mounted map, health display, grabbing and tracked-hand climbing are included.
-- **VR settings.** Configure comfort, controls and weapon preferences from the headset. The Credits page includes an optional Ko-fi QR code.
-- **Campaign.** The public launcher opens the original campaign menu and uses your saves. The market test teleport is disabled. Memory Block 4 follows its normal Bureau checkpoint.
-
 ## Visual notes
 
 The Animus loading room uses a shared image for both eyes. It can look flat in the headset, and the blue-cloud view can briefly appear during transitions. The requested continuous third-person stereo loading view remains unresolved. City gameplay uses stereo rendering. Nearby NPCs can occasionally flicker at the edge of the view. The lower cape is visible when looking down in first person.
 
-## AC1 VR mod V1 changelog
+## Changelog
+
+### V1.3
+
+- The Animus weapon wheel now shows five choices: Hidden Blade, Altaïr’s Short Blade, Altaïr’s Sword, Sword of Eden and Sword of Altaïr V2.
+- Choosing the short blade equips Altaïr’s brown-hilt back dagger. With the dagger drawn and your right hand away from your chest, press the right trigger to flip it around the hilt.
+- The Credits page in VR settings includes an optional Ko-fi QR code. The Windows VR Hub links to the V1.3 download.
+
+### Earlier releases
 
 - **V1.0.1:** Memory Block 4 starts inside the Assassin’s Bureau. Use your hands to climb out to the street.
 
