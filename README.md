@@ -2,7 +2,7 @@
   <img src="docs/img/hero.png" width="420" alt="First-person view from the mod: both of Altair's hands on a stone wall above a Jerusalem street">
 </p>
 
-<h1 align="center">Assassin's Creed VR (2007)</h1>
+<h1 align="center">Assassin's Creed VR (Director's Edition)</h1>
 
 <p align="center">
   <img src="https://img.shields.io/badge/runtime-OpenXR-0C6B7D?style=flat-square" alt="Runtime: OpenXR">
@@ -11,7 +11,7 @@
   <img src="https://img.shields.io/badge/status-in%20development-8C5A12?style=flat-square" alt="Status: in development">
 </p>
 
-<p align="center"><b>First-person VR · 6DoF head tracking · full motion controls for both hands · OpenXR rendering</b></p>
+<p align="center"><b>First-person VR · 6DoF head tracking · full motion controls for both hands</b></p>
 
 <p align="center"><b><a href="https://hngamers191.github.io/AC1-VR-MOD/">Open the site →</a></b></p>
 
