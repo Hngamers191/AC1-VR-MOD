@@ -23,6 +23,8 @@ with your own grip — running on the original game through OpenXR.
 Become Altair in full immersive VR with this Assassin's Creed VR port. Wield the hidden
 blade and Altair's sword in first person, and be an assassin in the Holy Land of Jerusalem.
 
+[Mod assets and implementation guide](ASSETS.md)
+
 ## The Animus weapon wheel
 
 Bring either hand to your chest and press its trigger. Move that controller’s thumbstick toward one of the five pictured weapons, then release the trigger to draw your choice. The crimson sector marks your selection and the center shows a larger view. The five choices are Hidden Blade, Altaïr’s Short Blade, Altaïr’s Sword, Sword of Eden and Sword of Altaïr V2. Click the right thumbstick to open VR settings separately.
@@ -64,14 +66,14 @@ In first person, bring either hand to your chest and press its trigger to open t
 
 ## Install and launch
 
-[Download AC1 VR V1.3 for Windows](https://github.com/Hngamers191/AC1-VR-MOD/releases/download/v1.3/AC1-VR-V1.3.zip) · [Download the VR Hub](https://github.com/Hngamers191/AC1-VR-MOD/releases/download/v1.3/AC1-VR-Hub-V1.3.zip).
+[Download AC1 VR v1.4 for Windows](https://github.com/Hngamers191/AC1-VR-MOD/releases/download/v1.4/AC1-VR-V1.4.zip) · [Download the VR Hub](https://github.com/Hngamers191/AC1-VR-MOD/releases/download/v1.3/AC1-VR-Hub-V1.3.zip).
 
 For the original **Assassin's Creed (2007)** on Steam for Windows. The base VR mod has
 been tested on Meta Quest 3.
 
 1. Install the original **Assassin's Creed (2007)** from Steam on Windows. Use
    **Manage → Browse local files** in Steam to open the game folder.
-2. Extract the AC1 VR V1.3 ZIP. Copy the complete mod folder containing `RUN.bat`
+2. Extract the AC1 VR v1.4 ZIP. Copy the complete mod folder containing `RUN.bat`
    into the game folder, next to the game's `.exe`.
 3. Connect your headset and start its PC OpenXR runtime. If you use SteamVR, set it as the active OpenXR runtime. Open the mod folder and run
    `RUN.bat` each time you play.
@@ -79,6 +81,13 @@ been tested on Meta Quest 3.
 In the headset, click the right thumbstick to open the settings menu.
 
 ## Changelog
+
+### v1.4
+
+- The third-person health bar and map are smaller and sit closer to the center of the headset view. Both eyes use one shared HUD image.
+- First-person climbing now recognizes nearby ladder rungs. In Comfort settings, choose **Ladders → Manual** to grip and pull down with alternating hands, or **Automatic** to climb with the left stick. Rung-by-rung climbing is a test feature awaiting an in-game ascent check.
+- The left hand can flex and turn while the hidden blade is extended. The blade retracts into the wrist as the hand moves.
+- The left stick responds sooner when walking or running, and the right stick responds sooner when looking around in first and third person.
 
 ### V1.3
 
