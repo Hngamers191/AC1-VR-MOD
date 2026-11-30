@@ -23,7 +23,7 @@ with your own grip — running on the original game through OpenXR.
 Become Altair in full immersive VR with this Assassin's Creed VR port. Wield the hidden
 blade and Altair's sword in first person, and be an assassin in the Holy Land of Jerusalem.
 
-[Mod assets and implementation guide](ASSETS.md)
+[Mod assets and implementation guide](docs/assets/README.md)
 
 ## The Animus weapon wheel
 
